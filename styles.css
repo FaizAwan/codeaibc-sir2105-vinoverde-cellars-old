@@ -1,0 +1,33 @@
+*{box-sizing:border-box} body{margin:0;font-family:Georgia,serif;background:#fdf4f6;color:#33101c}
+header{position:sticky;top:0;background:#fdf4f6f2;backdrop-filter:blur(8px);border-bottom:1px solid #0002;padding:14px 5vw;display:flex;justify-content:space-between;align-items:center;z-index:5}
+.logo{font-weight:800;font-size:1.3rem} .logo span{color:#7f1d3a}
+button{background:#7f1d3a;color:#fff;border:0;padding:10px 16px;border-radius:6px;cursor:pointer;font-weight:600}
+main{padding:24px 5vw 60px;max-width:1240px;margin:auto} .hero{padding:44px 0 20px} .hero h1{font-size:clamp(2rem,5vw,3.6rem);margin:.2em 0}
+.hero p{opacity:.8;font-size:1.1rem} .badge{color:#7f1d3a;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0} input,select{padding:11px 14px;border:1px solid #0003;border-radius:6px;font-size:1rem}
+#search{flex:1;min-width:200px} .chip{background:#fff;color:#33101c;border:1px solid #0003} .chip.on{background:#7f1d3a;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #0001;border-radius:6px;padding:20px;box-shadow:0 8px 24px #0001}
+.art{font-size:3rem;background:#fdf4f6;border-radius:6px;padding:22px;text-align:center}
+.tag{color:#7f1d3a;font-size:.78rem;font-weight:700;text-transform:uppercase} .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}
+#drawer{position:fixed;right:16px;bottom:16px;width:min(380px,92vw);background:#fff;color:#222;border-radius:16px;box-shadow:0 20px 50px #0004;padding:20px;display:none;z-index:9}
+#drawer.open{display:block} .admin{margin-top:48px;background:#fff;border:1px dashed #0004;border-radius:6px;padding:20px;color:#222}
+.admin form{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px} footer{padding:28px 5vw;border-top:1px solid #0002;opacity:.85}
+.slider{position:relative;margin:10px 0 26px;background:#fff;border:1px solid #0001;border-radius:6px;overflow:hidden;color:#222}
+.slide{display:none;grid-template-columns:1fr 1.4fr;gap:20px;align-items:center;padding:28px} .slide.on{display:grid;animation:fade .5s}
+@keyframes fade{from{opacity:0;transform:translateX(14px)}to{opacity:1}} .slideArt{font-size:5.5rem;text-align:center;background:#fdf4f6;border-radius:6px;padding:30px}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;padding:0;z-index:2} #prev{left:10px} #next{right:10px}
+#dots{text-align:center;padding:0 0 14px} .dot{width:10px;height:10px;border-radius:50%;padding:0;margin:0 4px;background:#0003} .dot.on{background:#7f1d3a}
+.reveal,.hero{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s} .reveal.in,.hero.in{opacity:1;transform:none}
+.card{position:relative} .heart{position:absolute;top:10px;right:10px;background:#fff;color:#7f1d3a;border:1px solid #0002;width:38px;height:38px;border-radius:50%;padding:0;font-size:1.1rem;z-index:2}
+.wish{background:#fff;color:#7f1d3a;border:1px solid #0003} .art{cursor:pointer}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);background:#111827;color:#fff;padding:12px 20px;border-radius:999px;z-index:50;transition:transform .3s;max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+#qv{position:fixed;inset:0;background:#0008;display:none;place-items:center;z-index:40;padding:16px} #qv.open{display:grid}
+#qvCard{background:#fff;color:#222;border-radius:18px;max-width:420px;width:100%;padding:24px;position:relative}
+#qvClose{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;padding:0}
+#countdown{background:#7f1d3a;color:#fff;font-weight:700;text-align:center;padding:10px;border-radius:6px;margin:0 0 18px}
+.testis{margin-top:44px;text-align:center} .testi{display:none;font-size:1.15rem;font-style:italic} .testi.on{display:block;animation:fade .5s}
+@media(max-width:640px){.slide{grid-template-columns:1fr;padding:20px} .slideArt{font-size:3.6rem;padding:18px} .toolbar input,.toolbar select{width:100%}}
+body{background:#1c1410} .card{background:#2a1e16;border-color:#4a3423} .chip{background:#2a1e16;color:#f5e9dc} input,select{background:#2a1e16;color:#f5e9dc}
+body{background:#241016} .card{background:#331a22;border-color:#5b2a3a} .chip{background:#331a22;color:#f7e6ec} input,select{background:#331a22;color:#f7e6ec} .art{background:#3d1f2a}
